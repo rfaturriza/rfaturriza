@@ -1,6 +1,10 @@
 # Hi, I'm @rfaturriza
 
-I build open-source tools for developers and designers who want to check their UI before shipping it.
+**Software Engineer & Open Source Builder.**
+
+I build developer tools, Kotlin Multiplatform SDKs, and useful products for the community. My work spans Kotlin, Flutter, and TypeScript.
+
+My latest tools help developers and designers check their UI before shipping it.
 
 **[Try OneChange](https://onechange-ecru.vercel.app)** · Ask a coding agent to change a button, then check whether it also moved the navigation. Your screenshots stay in your browser.
 
