@@ -1,35 +1,19 @@
-<h2> Hey there! I'm Rizky. <img src="https://c.tenor.com/Wx9IEmZZXSoAAAAi/hi.gif" width="25"></h2>
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="500"/>
+# Hi, I'm @rfaturriza
 
-<h3> 👨🏻‍💻 About Me </h3>
+I build open-source tools for developers and designers who want to check their UI before shipping it.
 
-- 🔭 &nbsp; I’m trying to be best in Software Development
-- 🤔 &nbsp; Happy to explore new technologies and developing software solutions and quick hacks.
-- 🎓 &nbsp; Graduated from Universitas Syiah Kuala (Electrical Engineering).
-- 💼 &nbsp; Open for Permanent Position.
-- 🌱 &nbsp; Enthusiast in Mobile, Web, Cloud Computing, AI.
+**[Try OneChange](https://onechange-ecru.vercel.app)** · Ask a coding agent to change a button, then check whether it also moved the navigation. Your screenshots stay in your browser.
 
-<h3>🛠 Tech Stack</h3>
+[![OneChange highlights changes to the navigation outside the selected button](onechange.png)](https://onechange-ecru.vercel.app)
 
-- 💻 &nbsp;  Dart | Kotlin | Golang | PHP | Java | Swift | Javascript | Typescript | Python
-- 🌐 &nbsp; Flutter | Android SDK | Jetpack Compose | Laravel | NextJs/ReactJs | NuxtJs/Vue.js | Bootstrap | Tailwind
-- 🛢 &nbsp; MySQL | MariaDB | Postgres | Firebase | Supabase
-- 🔧 &nbsp; Visual Studio code| Android Studio | IntelliJ
-- 🖥 &nbsp; Adobe Xd | Illustrator | Photoshop | Figma
-- 🤔 &nbsp; Linux SysAdmin | Virtualization | Docker
+## Three questions I ask before shipping
 
-</br>
+| Question | Try the tool |
+| --- | --- |
+| Did anything else change? | [OneChange](https://onechange-ecru.vercel.app) compares two screenshots outside a region you select. |
+| Which design would people pick without seeing the prompt? | [BlindUI](https://rfaturriza-blindui.fly.dev) reveals the setup after the vote. |
+| Where do people click first? | [ClickQuest](https://rfaturriza-clickquest.fly.dev) turns a screenshot into a task and plots the clicks. |
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rfaturriza&layout=compact&text_color=daf7dc&bg_color=151515)](https://github.com/rfaturriza/github-readme-stats)
+[Explore the OneChange code](https://github.com/rfaturriza/onechange) · [Explore the ClickQuest code](https://github.com/rfaturriza/clickquest)
 
-
-<h3> 🤝🏻 Connect with Me </h3>
-
-<p align="center">
-&nbsp; <a href="https://twitter.com/rfaturriza" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/twitter.png" width="50" /></a>  
-&nbsp; <a href="https://www.instagram.com/rfaturriza/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/instagram-new.png" width="50" /></a>  
-&nbsp; <a href="https://www.linkedin.com/in/rizky-faturriza-54123213b/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/linkedin.png" width="50" /></a>
-&nbsp; <a href="mailto:rfaturriza@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/gmail.png"  width="50" /></a>
-</p>
-
-⭐️ Template from [devSouvik](https://github.com/devSouvik)
+Found a visual change that was hard to catch? [Tell me about it](https://github.com/rfaturriza/onechange/issues) using a public example or a mockup.
